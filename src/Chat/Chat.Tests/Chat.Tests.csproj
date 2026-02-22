@@ -18,4 +18,8 @@
         <Using Include="Xunit"/>
     </ItemGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\Chat.Console\Chat.Console.csproj" />
+    </ItemGroup>
+
 </Project>
